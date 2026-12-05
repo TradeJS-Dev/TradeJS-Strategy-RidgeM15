@@ -33,7 +33,7 @@
     "@tradejs/strategy-head-and-shoulders": "3.0.10",
     "@tradejs/strategy-kit": "3.0.7",
     "@tradejs/strategy-liquidity-tails": "3.0.8",
-    "@tradejs/strategy-trading-patterns": "0.1.4",
+    "@tradejs/strategy-trading-patterns": "0.1.5",
     "@tradejs/strategy-trend-follow": "3.0.8",
     "@tradejs/strategy-trend-shift": "3.0.7",
     "@tradejs/types": "^3.1.30 || >=3.1.31-beta.323 <3.1.31",
@@ -67,7 +67,7 @@
     "@tradejs/strategy-head-and-shoulders": "3.0.10",
     "@tradejs/strategy-kit": "3.0.7",
     "@tradejs/strategy-liquidity-tails": "3.0.8",
-    "@tradejs/strategy-trading-patterns": "0.1.4",
+    "@tradejs/strategy-trading-patterns": "0.1.5",
     "@tradejs/strategy-trend-follow": "3.0.8",
     "@tradejs/strategy-trend-shift": "3.0.7",
     "@tradejs/types": "^3.1.30 || >=3.1.31-beta.323 <3.1.31"

@@ -1174,7 +1174,7 @@ __metadata:
     "@tradejs/strategy-head-and-shoulders": "npm:3.0.10"
     "@tradejs/strategy-kit": "npm:3.0.7"
     "@tradejs/strategy-liquidity-tails": "npm:3.0.8"
-    "@tradejs/strategy-trading-patterns": "npm:0.1.4"
+    "@tradejs/strategy-trading-patterns": "npm:0.1.5"
     "@tradejs/strategy-trend-follow": "npm:3.0.8"
     "@tradejs/strategy-trend-shift": "npm:3.0.7"
     "@tradejs/types": "npm:^3.1.30 || >=3.1.31-beta.323 <3.1.31"
@@ -1193,16 +1193,16 @@ __metadata:
     "@tradejs/strategy-head-and-shoulders": 3.0.10
     "@tradejs/strategy-kit": 3.0.7
     "@tradejs/strategy-liquidity-tails": 3.0.8
-    "@tradejs/strategy-trading-patterns": 0.1.4
+    "@tradejs/strategy-trading-patterns": 0.1.5
     "@tradejs/strategy-trend-follow": 3.0.8
     "@tradejs/strategy-trend-shift": 3.0.7
     "@tradejs/types": ^3.1.30 || >=3.1.31-beta.323 <3.1.31
   languageName: unknown
   linkType: soft
 
-"@tradejs/strategy-trading-patterns@npm:0.1.4":
-  version: 0.1.4
-  resolution: "@tradejs/strategy-trading-patterns@npm:0.1.4"
+"@tradejs/strategy-trading-patterns@npm:0.1.5":
+  version: 0.1.5
+  resolution: "@tradejs/strategy-trading-patterns@npm:0.1.5"
   peerDependencies:
     "@tradejs/core": ^3.0.1
     "@tradejs/strategy-diamond": ^0.1.1
@@ -1211,7 +1211,7 @@ __metadata:
     "@tradejs/strategy-head-and-shoulders": ^3.0.5
     "@tradejs/strategy-kit": ^3.0.5
     "@tradejs/types": ^3.0.1
-  checksum: 10c0/353d57a5c7ec736e5e1c6a98af99bcc00ba91506acb621eadbb8cf6d2f9c7b27fd1022d5f14e63abc4305b5eee49427eba12ec9e4174351d4d2b6c9a6ae8095c
+  checksum: 10c0/e2568c0bb7dfad43aff7a64f9ca51d03fffd285b7744d48c80d56f97e6e9e568e2ce90bac6a5a392c34e9b2ada611ea8c0770dcbf7c5c24b2920c1eb9feffc4e
   languageName: node
   linkType: hard
 

@@ -68,6 +68,17 @@ it("registers one strategy with the six original child packages", () => {
   expect(() => portfolio.parseConfig({ INTERVAL: "60" })).toThrow();
 });
 
+it("keeps the TradingPatterns child at full risk when the host opts production into half risk", () => {
+  const sources = portfolio.resolveChildren(
+    portfolio.parseConfig({ MAX_LOSS_VALUE: 1 }),
+  );
+  const child = sources.find(
+    ({ entry }) => entry.manifest.name === "TradingPatterns",
+  )!;
+  expect(child.config.MAX_LOSS_VALUE).toBe(1);
+  expect(child.config.HEADSHOULDERS_SHORT_RISK_MULTIPLIER).toBe(1);
+});
+
 it("keeps a hard-blocked signal out of both lists", () => {
   const blocked = {
     ...extra,
