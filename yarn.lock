@@ -1108,14 +1108,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tradejs/strategy-flag@npm:0.1.8":
-  version: 0.1.8
-  resolution: "@tradejs/strategy-flag@npm:0.1.8"
+"@tradejs/strategy-flag@npm:0.1.9":
+  version: 0.1.9
+  resolution: "@tradejs/strategy-flag@npm:0.1.9"
   peerDependencies:
     "@tradejs/core": ^3.0.1
     "@tradejs/strategy-kit": ^3.0.5
     "@tradejs/types": ^3.0.1
-  checksum: 10c0/1b808405f02f0e6487814d6b74bc197df05643ceaac7d24d291ebdb599fd137bdd5ee3b50a495523b0fc7e084dc013287c7fe87fa043e37a0242941939ac87d1
+  checksum: 10c0/bc242bdcd04e9600f3fafb48049acb5d95ce723ccae15601b87ce949e719bb31c25cfc81ed1de6f16e89d098b4b212b0dcc0c0a0e0f91d31c833078b0d8428a8
   languageName: node
   linkType: hard
 
@@ -1169,7 +1169,7 @@ __metadata:
     "@tradejs/core": "npm:^3.1.30 || >=3.1.31-beta.323 <3.1.31"
     "@tradejs/strategy-diamond": "npm:0.1.4"
     "@tradejs/strategy-double-tap": "npm:3.0.7"
-    "@tradejs/strategy-flag": "npm:0.1.8"
+    "@tradejs/strategy-flag": "npm:0.1.9"
     "@tradejs/strategy-gartley": "npm:0.1.4"
     "@tradejs/strategy-head-and-shoulders": "npm:3.0.10"
     "@tradejs/strategy-kit": "npm:3.0.7"
@@ -1188,7 +1188,7 @@ __metadata:
     "@tradejs/core": ^3.1.30 || >=3.1.31-beta.323 <3.1.31
     "@tradejs/strategy-diamond": 0.1.4
     "@tradejs/strategy-double-tap": 3.0.7
-    "@tradejs/strategy-flag": 0.1.8
+    "@tradejs/strategy-flag": 0.1.9
     "@tradejs/strategy-gartley": 0.1.4
     "@tradejs/strategy-head-and-shoulders": 3.0.10
     "@tradejs/strategy-kit": 3.0.7
