@@ -8,9 +8,15 @@ An additional entry waits for the next 15-minute candle to close in the trade di
 
 The model weights are fixed. The SHA-256 of `src/model.json` is `f3f15135d56df9b03bfa7c7a47763cb65c6ef61736fb515dc19316c4af975970`.
 
+## Variant F
+
+Set `RIDGE_VARIANT_F: true` to use the frozen regular and additional entry models in `src/fit-f.json` from 19 October 2026 UTC. This mode requires aligned market breadth and live portfolio capacity. It excludes wide candles with low turnover and keeps the last available place for a regular entry.
+
+Regular HeadAndShoulders longs and TradingPatterns HeadAndShoulders shorts use half risk. Eligible grouped Flag shorts use 30% and additional TrendShift shorts use 20%. The next-candle confirmation path uses 50%. All fractions apply to the configured `MAX_LOSS_VALUE`. The default remains the original model.
+
 ## Connect to TradeJS Project
 
-Use stable TradeJS 3.x from `3.1.30` onward or a TradeJS `3.1.31` beta from `3.1.31-beta.323` onward. TradeJS Project pins the exact versions it runs. See `peerDependencies` for the supported ranges.
+Use TradeJS `3.1.31-beta.365` or later for variant F. Stable `3.1.30` supports only the original mode. TradeJS Project pins the exact versions it runs. See `peerDependencies` for the supported ranges.
 
 For a standalone npm project using a beta, pin `@tradejs/core` and `@tradejs/types` to that beta in the root `dependencies` and repeat both pins in the root `overrides`. Some of RidgeM15's source strategies still declare stable-only ranges.
 

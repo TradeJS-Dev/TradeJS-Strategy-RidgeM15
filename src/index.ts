@@ -11,6 +11,7 @@ import type {
   PortfolioEntryCandidate,
   StrategyConfig,
 } from "@tradejs/types";
+import { selectF } from "./selectF";
 import { resolveSources } from "./children";
 import {
   allowsException,
@@ -30,6 +31,7 @@ const defaults: StrategyConfig = {
   INTERVAL: "15",
   UNIVERSE: "crypto",
   MAX_LOSS_VALUE: 10,
+  RIDGE_VARIANT_F: false,
 };
 
 const baseParser = createCostIsolatedStrategyConfigParser({
@@ -73,7 +75,12 @@ export const RidgeM15StrategyDefinition = definePortfolioStrategy({
     return resolveSources("PARITY", config.MAX_LOSS_VALUE);
   },
   execution: frozenSettings,
-  selectEntries({ candidates, market, closedAt }) {
+  requiresMarketBreadth(config) {
+    return config.RIDGE_VARIANT_F === true;
+  },
+  selectEntries(batch) {
+    if (batch.config?.RIDGE_VARIANT_F === true) return selectF(batch);
+    const { candidates, market, closedAt } = batch;
     const ranked = rankCandidates(
       candidates.flatMap((candidate) => {
         const model = modelCandidate(candidate);

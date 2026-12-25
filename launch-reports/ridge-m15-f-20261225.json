@@ -1,0 +1,24 @@
+{
+  "schema": "tradejs-launch-report/v1",
+  "strategy": "RidgeM15",
+  "candidate": "RidgeM15 F",
+  "sourceSha256": "711607bf8d24c4813c0275f2b2cadf8a4bc566e25f8b3930a610052f7eefe916",
+  "researchRiskUsdt": 10,
+  "note": "Retrospective trading list replay with a portfolio reset on 19 October 2026. Fees, slippage and financing are included. F reduced closed drawdown and total profit versus A. The final fitted coefficients are frozen for live decisions.",
+  "period": {
+    "start": 1702944000000,
+    "end": 1797638400000
+  },
+  "metrics": {
+    "trades": 1235,
+    "winRatePercent": 55.22,
+    "pnl": 2294.66,
+    "profitFactor": 1.5612,
+    "maxDrawdown": 126.41,
+    "maxDrawdownDurationDays": 84.26
+  },
+  "chart": {
+    "caption": "RidgeM15 F on Bybit USDT perpetuals, historical trading list",
+    "sha256": "edcbf19d76f523906287c9354446deffd038eeeef29bc4ec824be889b86d01af"
+  }
+}

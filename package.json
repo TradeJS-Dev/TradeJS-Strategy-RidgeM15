@@ -25,7 +25,7 @@
   },
   "sideEffects": false,
   "devDependencies": {
-    "@tradejs/core": "^3.1.30 || >=3.1.31-beta.323 <3.1.31",
+    "@tradejs/core": "^3.1.30 || >=3.1.31-beta.365 <3.1.31",
     "@tradejs/strategy-diamond": "0.1.4",
     "@tradejs/strategy-double-tap": "3.0.7",
     "@tradejs/strategy-flag": "0.1.9",
@@ -33,10 +33,10 @@
     "@tradejs/strategy-head-and-shoulders": "3.0.10",
     "@tradejs/strategy-kit": "3.0.7",
     "@tradejs/strategy-liquidity-tails": "3.0.8",
-    "@tradejs/strategy-trading-patterns": "0.1.5",
+    "@tradejs/strategy-trading-patterns": "0.1.6",
     "@tradejs/strategy-trend-follow": "3.0.8",
     "@tradejs/strategy-trend-shift": "3.0.7",
-    "@tradejs/types": "^3.1.30 || >=3.1.31-beta.323 <3.1.31",
+    "@tradejs/types": "^3.1.30 || >=3.1.31-beta.365 <3.1.31",
     "@types/jest": "^29.5.14",
     "jest": "^29.7.0",
     "prettier": "^3.6.2",
@@ -59,7 +59,7 @@
   "license": "BUSL-1.1",
   "author": "aleksnick (https://github.com/aleksnick)",
   "peerDependencies": {
-    "@tradejs/core": "^3.1.30 || >=3.1.31-beta.323 <3.1.31",
+    "@tradejs/core": "^3.1.30 || >=3.1.31-beta.365 <3.1.31",
     "@tradejs/strategy-diamond": "0.1.4",
     "@tradejs/strategy-double-tap": "3.0.7",
     "@tradejs/strategy-flag": "0.1.9",
@@ -67,10 +67,10 @@
     "@tradejs/strategy-head-and-shoulders": "3.0.10",
     "@tradejs/strategy-kit": "3.0.7",
     "@tradejs/strategy-liquidity-tails": "3.0.8",
-    "@tradejs/strategy-trading-patterns": "0.1.5",
+    "@tradejs/strategy-trading-patterns": "0.1.6",
     "@tradejs/strategy-trend-follow": "3.0.8",
     "@tradejs/strategy-trend-shift": "3.0.7",
-    "@tradejs/types": "^3.1.30 || >=3.1.31-beta.323 <3.1.31"
+    "@tradejs/types": "^3.1.30 || >=3.1.31-beta.365 <3.1.31"
   },
   "repository": {
     "type": "git",
