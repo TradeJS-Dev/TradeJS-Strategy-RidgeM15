@@ -2,6 +2,14 @@
 
 `@tradejs/strategy-ridge-m15` is a TradeJS portfolio strategy for crypto markets. It collects signals from TrendFollow, DoubleTap, HeadAndShoulders, LiquidityTails, TradingPatterns, and TrendShift. TradingPatterns evaluates one-hour candles and the other five strategies evaluate 15-minute candles.
 
+> **[Trading risks](https://docs.tradejs.dev/introduction/trading-risks)**
+>
+> Strategy signals and settings do not constitute investment advice.
+> Backtests simulate trades on historical data and cannot guarantee future returns.
+> You can lose your entire trading capital. Leverage magnifies losses.
+> Software errors and connection or exchange failures can disrupt automated orders.
+> You are responsible for your settings, risk limits and trading decisions.
+
 Ridge regression estimates net return per unit of risk and ranks signals from the same candle close across symbols. Signals accepted by their source filters can enter without an extra confirmation candle. RidgeM15 can also consider a TradingPatterns signal with one target that the AI gate rejected for low quality. The original quality must be at least 2, the signal must pass the structural checks, and Ridge must estimate a net return of at least 0.5 times the initial risk.
 
 An additional entry waits for the next 15-minute candle to close in the trade direction without touching the stop or target. At the following open, the portfolio checks available capacity and requires the reward-to-risk ratio after costs to exceed the source strategy's minimum. Regular entries use `MAX_LOSS_VALUE`, which defaults to 10 USDT. Additional entries use half of `MAX_LOSS_VALUE`, including estimated costs at the stop. The portfolio allows up to five open positions and one per symbol.
